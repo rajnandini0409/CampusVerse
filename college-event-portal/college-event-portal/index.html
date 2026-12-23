@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="CampusVerse — discover, register and celebrate college events.">
+  <title>CampusVerse | College Fest 2026</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav container" aria-label="Main navigation">
+      <a class="brand" href="#home"><span class="brand-mark">✦</span> Campus<span>Verse</span></a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+      <div class="nav-links" id="navLinks">
+        <a href="#home">Home</a><a href="#events">Events</a><a href="#schedule">Schedule</a>
+        <a href="#gallery">Gallery</a><a href="#contact">Contact</a>
+        <a class="nav-cta" href="#register">Register now ↗</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-glow glow-one"></div><div class="hero-glow glow-two"></div>
+      <div class="container hero-content">
+        <p class="eyebrow"><span class="live-dot"></span> THE ANNUAL COLLEGE FEST · 2026</p>
+        <h1>Make memories.<br><span>Make some noise.</span></h1>
+        <p class="hero-copy">Three days of ideas, music, competition and campus energy. Your next favourite memory starts here.</p>
+        <div class="hero-actions"><a class="button button-primary" href="#events">Explore events <span>↗</span></a><a class="button button-ghost" href="#schedule">View schedule</a></div>
+        <div class="hero-meta"><div><strong>25+</strong><small>Events</small></div><div><strong>3</strong><small>Days</small></div><div><strong>2K+</strong><small>Students</small></div></div>
+      </div>
+      <div class="hero-sticker sticker-top">CREATE <span>✳</span></div><div class="hero-sticker sticker-bottom">CONNECT · COMPETE · CELEBRATE</div>
+    </section>
+
+    <section class="section events-section" id="events">
+      <div class="container">
+        <div class="section-heading"><div><p class="eyebrow">FIND YOUR THING</p><h2>Something for <span>everyone.</span></h2></div><p class="section-intro">From the stage to the gaming arena, pick your challenge and bring your crew.</p></div>
+        <div class="filter-row" role="group" aria-label="Filter events">
+          <button class="filter-btn active" data-filter="all">All events</button>
+          <button class="filter-btn" data-filter="music">Music & Arts</button>
+          <button class="filter-btn" data-filter="tech">Tech</button>
+          <button class="filter-btn" data-filter="sports">Sports</button>
+          <button class="filter-btn" data-filter="culture">Culture</button>
+        </div>
+        <div class="event-grid" id="eventGrid">
+          <article class="event-card" data-category="music"><div class="event-art art-music"><span>♫</span><small>LIVE STAGE</small></div><div class="event-info"><div class="event-top"><span class="tag">Music & Arts</span><span class="event-date">12 DEC · 5 PM</span></div><h3>Battle of Bands</h3><p>Bring your sound, own the stage and let the crowd decide.</p><button class="text-link register-event" data-event="Battle of Bands">Register for event ↗</button></div></article>
+          <article class="event-card" data-category="tech"><div class="event-art art-tech"><span>⌘</span><small>BUILD SOMETHING</small></div><div class="event-info"><div class="event-top"><span class="tag">Tech</span><span class="event-date">13 DEC · 9 AM</span></div><h3>CodeStorm Hackathon</h3><p>Team up, solve a real problem and ship a creative solution.</p><button class="text-link register-event" data-event="CodeStorm Hackathon">Register for event ↗</button></div></article>
+          <article class="event-card" data-category="culture"><div class="event-art art-dance"><span>✺</span><small>FEEL THE RHYTHM</small></div><div class="event-info"><div class="event-top"><span class="tag">Culture</span><span class="event-date">12 DEC · 2 PM</span></div><h3>Groove & Move</h3><p>Solo or crew — show us the moves you have been practising.</p><button class="text-link register-event" data-event="Groove & Move">Register for event ↗</button></div></article>
+          <article class="event-card" data-category="sports"><div class="event-art art-sports"><span>◎</span><small>GAME ON</small></div><div class="event-info"><div class="event-top"><span class="tag">Sports</span><span class="event-date">13 DEC · 11 AM</span></div><h3>Campus E-Sports</h3><p>Test your reflexes and strategy in our gaming showdown.</p><button class="text-link register-event" data-event="Campus E-Sports">Register for event ↗</button></div></article>
+          <article class="event-card" data-category="music"><div class="event-art art-photo"><span>▣</span><small>FRAME THE MOMENT</small></div><div class="event-info"><div class="event-top"><span class="tag">Music & Arts</span><span class="event-date">14 DEC · 10 AM</span></div><h3>Shutter Stories</h3><p>Capture campus life through your own creative lens.</p><button class="text-link register-event" data-event="Shutter Stories">Register for event ↗</button></div></article>
+          <article class="event-card" data-category="tech"><div class="event-art art-quiz"><span>?</span><small>THINK FAST</small></div><div class="event-info"><div class="event-top"><span class="tag">Tech</span><span class="event-date">14 DEC · 1 PM</span></div><h3>Brainwave Quiz</h3><p>A fast-paced quiz for curious minds and fearless teams.</p><button class="text-link register-event" data-event="Brainwave Quiz">Register for event ↗</button></div></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="schedule-section section" id="schedule">
+      <div class="container">
+        <div class="section-heading"><div><p class="eyebrow">PLAN YOUR FEST</p><h2>Three days. <span>Full energy.</span></h2></div><p class="section-intro">Save your favourites and make sure you do not miss a moment.</p></div>
+        <div class="schedule-tabs"><button class="day-tab active" data-day="day1">12 Dec · Day 1</button><button class="day-tab" data-day="day2">13 Dec · Day 2</button><button class="day-tab" data-day="day3">14 Dec · Day 3</button></div>
+        <div class="schedule-list" id="scheduleList"></div>
+      </div>
+    </section>
+
+    <section class="register-section section" id="register">
+      <div class="container register-layout">
+        <div class="register-copy"><p class="eyebrow">YOUR SPOT IS WAITING</p><h2>Be part of<br><span>the story.</span></h2><p>Fill in the form to register your interest. Our student team will get in touch with event details.</p><div class="register-note"><span>✦</span><div><strong>One form, one step closer.</strong><small>Choose your event and submit your details.</small></div></div></div>
+        <form class="registration-form" id="registrationForm" novalidate>
+          <h3>Event registration</h3><p class="form-subtitle">All fields marked * are required.</p>
+          <div class="form-row"><div class="field"><label for="fullName">Full name *</label><input id="fullName" name="fullName" type="text" placeholder="Your name" required></div><div class="field"><label for="studentId">Student ID *</label><input id="studentId" name="studentId" type="text" placeholder="e.g. 22IT104" required></div></div>
+          <div class="field"><label for="email">College email *</label><input id="email" name="email" type="email" placeholder="you@college.edu" required></div>
+          <div class="form-row"><div class="field"><label for="department">Department *</label><select id="department" name="department" required><option value="">Select department</option><option>Computer Science / IT</option><option>Electronics</option><option>Mechanical</option><option>Electrical</option><option>Management</option><option>Other</option></select></div><div class="field"><label for="eventChoice">Choose event *</label><select id="eventChoice" name="eventChoice" required><option value="">Select event</option><option>Battle of Bands</option><option>CodeStorm Hackathon</option><option>Groove & Move</option><option>Campus E-Sports</option><option>Shutter Stories</option><option>Brainwave Quiz</option></select></div></div>
+          <label class="consent"><input type="checkbox" id="consent" required><span>I confirm that the information provided is correct.</span></label>
+          <p class="form-message" id="formMessage" aria-live="polite"></p>
+          <button class="button button-primary submit-button" type="submit">Submit registration <span>↗</span></button>
+          <small class="privacy-note">Demo project: registrations are saved in this browser only.</small>
+        </form>
+      </div>
+    </section>
+
+    <section class="gallery-section section" id="gallery">
+      <div class="container"><div class="section-heading"><div><p class="eyebrow">THE CAMPUS FEELS</p><h2>Moments worth <span>replaying.</span></h2></div><p class="section-intro">A little preview of the colour, creativity and community that make campus festivals special.</p></div>
+        <div class="gallery-grid">
+          <div class="gallery-tile gallery-one"><span>01 / THE STAGE</span><strong>Turn it up.</strong></div>
+          <div class="gallery-tile gallery-two"><span>02 / THE CROWD</span><strong>Find your people.</strong></div>
+          <div class="gallery-tile gallery-three"><span>03 / THE CREATE</span><strong>Make it yours.</strong></div>
+          <div class="gallery-tile gallery-four"><span>04 / THE WIN</span><strong>Earn the moment.</strong></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact-section section" id="contact">
+      <div class="container contact-card"><div><p class="eyebrow">NEED A HAND?</p><h2>Let's make it <span>happen.</span></h2><p>Questions about registrations, event rules or volunteering? Reach out to the student organising team.</p></div><div class="contact-details"><a href="mailto:festdesk@campusverse.edu">✉ festdesk@campusverse.edu</a><p>⌖ Student Activity Centre, Main Campus</p><p>◷ Mon–Fri · 10:00 AM–4:00 PM</p></div></div>
+    </section>
+  </main>
+
+  <footer class="footer"><div class="container footer-inner"><a class="brand" href="#home"><span class="brand-mark">✦</span> Campus<span>Verse</span></a><p>Made for the moments between classes.</p><a href="#home">Back to top ↑</a></div><div class="container copyright">© 2026 CampusVerse College Fest. Student project demo.</div></footer>
+</body>
+</html>
